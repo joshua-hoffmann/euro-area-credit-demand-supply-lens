@@ -1,0 +1,15 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+data/raw/
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+.codex/
+.agents/
